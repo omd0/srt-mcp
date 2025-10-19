@@ -1,0 +1,9 @@
+{
+  "mcpServers": [
+    {
+      "name": "srt-translation-mcp-server",
+      "command": ["node", "dist/index.js"],
+      "transport": "stdio"
+    }
+  ]
+}

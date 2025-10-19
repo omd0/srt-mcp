@@ -1,0 +1,20 @@
+1
+00:00:01,000 --> 00:00:04,000
+Hello world! This is a test subtitle.
+
+2
+00:00:05,000 --> 00:00:08,000
+<b>Speaker 1:</b> How are you doing today?
+
+3
+00:00:09,000 --> 00:00:12,000
+<b>Speaker 2:</b> I'm doing great, thank you for asking.
+
+4
+00:00:13,000 --> 00:00:16,000
+This is a longer subtitle with <i>italic text</i> and <u>underlined text</u>.
+
+5
+00:00:17,000 --> 00:00:20,000
+Final subtitle with multiple lines
+of text for testing purposes.

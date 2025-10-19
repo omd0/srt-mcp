@@ -1,0 +1,22 @@
+{
+  "workflow": "Conversation Translation Workflow",
+  "inputFile": "/home/omd/Documents/Mix/SRT-MCP/Example.srt",
+  "outputFile": "/home/omd/Documents/Mix/SRT-MCP/Example_Conversation_Translated.srt",
+  "targetLanguage": "es",
+  "sourceLanguage": "en",
+  "processing": {
+    "totalChunks": 237,
+    "totalSubtitles": 2200,
+    "averageChunkSize": "9.3"
+  },
+  "translation": {
+    "translatedChunks": 237,
+    "questionsTranslated": 317,
+    "narrationTranslated": 239,
+    "speakersIdentified": 4
+  },
+  "timing": {
+    "totalAdjustments": 291000,
+    "averageAdjustment": 132.27272727272728
+  }
+}

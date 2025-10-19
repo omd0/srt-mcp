@@ -1,0 +1,200 @@
+1
+00:00:02,000 --> 00:00:07,000
+Downloaded from
+YTS.MX
+
+2
+00:00:08,000 --> 00:00:13,000
+Official YIFY movies site:
+YTS.MX
+
+3
+00:01:12,833 --> 00:01:14,083
+My name is Ling Min.
+
+4
+00:01:14,166 --> 00:01:16,083
+Ling means soaring, Min means agile.
+
+5
+00:01:16,166 --> 00:01:17,875
+I am a patient with uremia.
+
+6
+00:01:18,708 --> 00:01:23,166
+In three months, 12 days
+five hours and 33 minutes
+
+7
+00:01:23,250 --> 00:01:24,625
+I will turn 25 years old.
+
+8
+00:01:25,708 --> 00:01:27,041
+I am not being sentimental.
+
+9
+00:01:27,666 --> 00:01:30,416
+I have been counting the seconds
+ever since I got sick.
+
+10
+00:01:31,666 --> 00:01:32,916
+<i>In the first six months,</i>
+
+11
+00:01:33,000 --> 00:01:35,291
+{\an8}<i>I was trying to figure out
+the cause of my kidney failure.</i>
+
+12
+00:01:35,958 --> 00:01:38,083
+{\an8}<i>Was it due to holding in urine,
+eating too much salt,</i>
+
+13
+00:01:38,166 --> 00:01:39,166
+<i>or irregular sleep patterns?</i>
+
+14
+00:01:39,833 --> 00:01:41,041
+<i>Then I got tired of thinking about this.</i>
+
+15
+00:01:41,708 --> 00:01:43,041
+<i>My doctor told me that</i>
+
+16
+00:01:43,125 --> 00:01:45,041
+<i>my renal tubules
+had already undergone fibrosis.</i>
+
+17
+00:01:45,750 --> 00:01:49,083
+{\an8}<i>To make it clearer
+he pointed at the kidneys</i>
+
+18
+00:01:49,166 --> 00:01:50,458
+{\an8}<i>on the diagram of human organs, saying...</i>
+
+19
+00:01:50,541 --> 00:01:52,500
+{\an8}Yours are like two loofahs hanging there.
+
+20
+00:01:54,083 --> 00:01:56,750
+<i>Driven by the strong desire to live,</i>
+
+21
+00:01:56,833 --> 00:01:59,791
+<i>I started living a delicate
+and self-disciplined life.</i>
+
+22
+00:02:00,916 --> 00:02:03,166
+<i>Taking medicines punctually,</i>
+
+23
+00:02:03,250 --> 00:02:05,791
+{\an8}<i>drinking water meticulously,
+eating food carefully.</i>
+
+24
+00:02:06,500 --> 00:02:07,791
+<i>To control my salt intake,</i>
+
+25
+00:02:07,875 --> 00:02:11,083
+<i>I quit my favorite kimchi
+and Laoganma sauce.</i>
+
+26
+00:02:11,916 --> 00:02:13,250
+<i>To control my potassium intake,</i>
+
+27
+00:02:13,333 --> 00:02:15,708
+<i>I weigh and calculate
+the potassium amount in every meal.</i>
+
+28
+00:02:16,625 --> 00:02:17,666
+<i>To control my phosphorus intake,</i>
+
+29
+00:02:17,750 --> 00:02:19,708
+<i>I blanch every single
+piece of meat before eating it.</i>
+
+30
+00:02:20,375 --> 00:02:23,916
+<i>Blanching makes it as dry
+as playdough and hard to swallow,</i>
+
+31
+00:02:24,000 --> 00:02:26,500
+<i>but it's still better than insomnia,
+edema, whole-body itching</i>
+
+32
+00:02:26,583 --> 00:02:29,291
+<i>caused by hyperphosphatemia.</i>
+
+33
+00:02:30,250 --> 00:02:33,083
+<i>In addition to these,
+my blood pressure, heart rate</i>
+
+34
+00:02:33,166 --> 00:02:34,958
+<i>and tiny amount of urine</i>
+
+35
+00:02:35,041 --> 00:02:37,500
+<i>also need to be monitored
+every single moment.</i>
+
+36
+00:02:37,583 --> 00:02:40,666
+{\an8}<i>If the fluctuation
+of any indicator is overlooked,</i>
+
+37
+00:02:40,750 --> 00:02:42,750
+{\an8}<i>my life might be taken away.</i>
+
+38
+00:02:42,833 --> 00:02:45,041
+<i>My pulse rate is 64 beats per minute.</i>
+
+39
+00:02:45,125 --> 00:02:46,458
+<i>What's more,</i>
+
+40
+00:02:46,541 --> 00:02:48,875
+<i>dialysis machines take over
+the work of my two kidneys</i>
+
+41
+00:02:49,458 --> 00:02:52,333
+<i>helping me filter out toxins
+from my blood regularly.</i>
+
+42
+00:02:52,416 --> 00:02:54,458
+{\an8}<i>So I am living a life
+with endless dialysis.</i>
+
+43
+00:02:54,541 --> 00:02:57,750
+{\an8}<i>Three times every week,
+four hours every time.</i>
+
+44
+00:02:57,833 --> 00:02:59,666
+{\an8}- Is there any bleeding in your body?
+- No.
+
+45

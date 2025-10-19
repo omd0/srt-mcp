@@ -1,0 +1,16 @@
+{
+  "workflow": "SRT Conversation Translation",
+  "inputFile": "Example.srt",
+  "outputFile": "Example_AI_Output.srt",
+  "targetLanguage": "fr",
+  "processing": {
+    "totalChunks": 237,
+    "totalSubtitles": 2200,
+    "averageChunkSize": "9.3"
+  },
+  "translation": {
+    "questionsTranslated": 317,
+    "narrationTranslated": 239,
+    "speakersIdentified": 1
+  }
+}

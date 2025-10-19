@@ -1,0 +1,18 @@
+{
+  "totalChunks": 139,
+  "totalEntries": 2200,
+  "averageChunkSize": 15.827338129496402,
+  "speakerAnalysis": {
+    "uniqueSpeakers": 0,
+    "speakerChanges": 0
+  },
+  "conversationFlow": {
+    "questions": 317,
+    "exclamations": 163,
+    "narration": 239
+  },
+  "timingAdjustments": {
+    "totalAdjustments": 440000,
+    "averageAdjustment": 200
+  }
+}
